@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Last Glyph</title>
+<meta name="description" content="Privacy Policy for Last Glyph. What the game collects, why, and your rights.">
+<meta name="theme-color" content="#0a0918">
+<link rel="icon" type="image/png" href="../icon.png">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0a0918;
+  --ink: #f4f2ff;
+  --soft: rgba(244, 242, 255, 0.74);
+  --faint: rgba(244, 242, 255, 0.5);
+  --rule: rgba(255, 255, 255, 0.11);
+  --glass: rgba(255, 255, 255, 0.045);
+  --accent: #ff5fd2;
+  --link: #ff9be6;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0;
+  padding: 0 20px 96px;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 520px at 50% -180px, rgba(255, 95, 210, 0.16), transparent 70%),
+    radial-gradient(900px 600px at 100% 0, rgba(110, 90, 255, 0.12), transparent 70%),
+    var(--bg);
+  font-family: Roboto, "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+main, header.site, footer.site { max-width: 720px; margin: 0 auto; }
+header.site { padding: 28px 0 22px; border-bottom: 1px solid var(--rule); margin-bottom: 40px; }
+.brand { display: inline-flex; align-items: center; gap: 14px; color: var(--ink); text-decoration: none; }
+.brand img { width: 46px; height: 46px; border-radius: 12px; box-shadow: 0 0 24px rgba(255, 95, 210, 0.35); }
+.wordmark {
+  font-weight: 900;
+  font-size: 22px;
+  line-height: 0.95;
+  letter-spacing: 0.04em;
+  transform: skewX(-10deg);
+  display: inline-block;
+}
+.wordmark span { display: block; }
+nav.site { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+nav.site a, nav.site .here {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--glass);
+  color: var(--soft);
+  text-decoration: none;
+}
+nav.site a:hover { color: var(--ink); border-color: rgba(255, 255, 255, 0.3); }
+nav.site .here { color: #0a0918; background: var(--ink); border-color: var(--ink); }
+h1 { font-size: 36px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 12px; }
+h2 { font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; margin: 48px 0 14px; }
+h3 { font-size: 19px; margin: 32px 0 10px; }
+hr + h2 { margin-top: 8px; }
+p { margin: 0 0 18px; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+ul, ol { margin: 0 0 18px; padding-left: 24px; }
+li { margin-bottom: 8px; }
+li > ul, li > ol { margin: 8px 0 0; }
+li::marker { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.88em; background: var(--glass); padding: 2px 5px; border-radius: 4px; }
+strong { font-weight: 700; }
+.meta { color: var(--faint); font-size: 15px; margin-bottom: 28px; }
+.toc { background: var(--glass); border: 1px solid var(--rule); border-radius: 14px; padding: 20px 24px; margin-bottom: 32px; }
+.toc h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; margin: 0 0 12px; color: var(--faint); }
+.toc ol { margin: 0; padding-left: 22px; }
+.toc li { margin-bottom: 4px; }
+.table-wrap { overflow-x: auto; margin: 0 0 22px; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font-size: 15.5px; }
+th, td { border: 1px solid var(--rule); padding: 9px 12px; text-align: left; vertical-align: top; }
+th { background: var(--glass); font-weight: 700; }
+.cards { display: grid; gap: 12px; margin: 28px 0 36px; }
+.card {
+  display: block;
+  padding: 18px 22px;
+  border-radius: 14px;
+  border: 1px solid var(--rule);
+  background: var(--glass);
+  color: var(--ink);
+  text-decoration: none;
+}
+.card:hover { border-color: rgba(255, 95, 210, 0.55); color: var(--ink); }
+.card b { display: block; font-size: 18px; }
+.card span { color: var(--soft); font-size: 15px; }
+.lead { color: var(--soft); font-size: 18px; }
+footer.site { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--rule); color: var(--faint); font-size: 14px; }
+footer.site p { margin: 0 0 8px; }
+footer.site a { color: var(--soft); margin-right: 16px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; padding: 0 16px 72px; }
+  h1 { font-size: 28px; }
+  h2 { font-size: 21px; margin-top: 40px; }
+  h3 { font-size: 18px; }
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../"><img src="../icon.png" alt=""><span class="wordmark"><span>LAST</span><span>GLYPH</span></span></a>
+  <nav class="site"><span class="here">Privacy Policy</span><a href="../terms/">Terms of Use</a><a href="../delete-account/">Delete your account</a><a href="../support/">Support</a></nav>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Last Glyph</strong><br>Last updated: 10 December 2026</p>
+<p>Last Glyph is a typing game made by Prime Software Studio ("we", "us"). This policy explains what the game collects, why, who else sees it, and what you can do about it.</p>
+<p>In short:</p>
+<ul><li><strong>You can play without an account.</strong> As a guest, nothing about you leaves your device.</li><li><strong>An account needs only an email address</strong> and a player name you choose.</li><li><strong>We do not sell your data</strong>, and the game shows no ads.</li><li><strong>There is no analytics, advertising or tracking code in the game.</strong></li></ul>
+<hr>
+<div class="toc"><h2 id="contents">Contents</h2>
+<ol><li><a href="#1-who-we-are">Who we are</a></li><li><a href="#2-what-we-collect">What we collect</a></li><li><a href="#3-why-we-use-it-and-our-legal-basis">Why we use it, and our legal basis</a></li><li><a href="#4-what-other-players-can-see">What other players can see</a></li><li><a href="#5-companies-that-process-data-for-us">Companies that process data for us</a></li><li><a href="#6-where-your-data-is-stored">Where your data is stored</a></li><li><a href="#7-what-we-do-not-do">What we do not do</a></li><li><a href="#8-children">Children</a></li><li><a href="#9-security">Security</a></li><li><a href="#10-how-long-we-keep-things">How long we keep things</a></li><li><a href="#11-deleting-your-account">Deleting your account</a></li><li><a href="#12-your-rights">Your rights</a></li><li><a href="#13-changes-to-this-policy">Changes to this policy</a></li><li><a href="#14-contact">Contact</a></li></ol></div>
+<hr>
+<h2 id="1-who-we-are">1. Who we are</h2>
+<p>Last Glyph is developed and operated by <strong>Prime Software Studio</strong>.</p>
+<p>For data protection purposes, Prime Software Studio is the <strong>data controller</strong> for the information described here. That means we decide what is collected and why.</p>
+<p>Contact: <strong><a href="mailto:support@lastglyph.com">support@lastglyph.com</a></strong></p>
+<hr>
+<h2 id="2-what-we-collect">2. What we collect</h2>
+<h3 id="if-you-play-as-a-guest">If you play as a guest</h3>
+<p><strong>Nothing about you is sent to us.</strong> Your pilots (the names you type in), scores, coins, ships, attack levels, settings and the players you hide on the leaderboard are saved only in the game's own storage on your device. Uninstalling the game deletes them. If you report a player's name, we receive only that name.</p>
+<h3 id="if-you-create-an-account">If you create an account</h3>
+<ul><li><strong>Email address</strong>, to send you a one-time login code. You never set a password.</li><li><strong>Player name</strong>, 3 to 12 letters, numbers or underscores. It is shown on the leaderboard.</li><li><strong>Game progress</strong>: your coins, gems, the ships and attacks you own, the ship you fly, and your best score. This is what lets your progress follow you to another device.</li><li><strong>Leaderboard scores</strong>: your best score, the wave you reached and your typing speed (words per minute), for each week and for all time, with the date. To check that a score is possible, the game also sends how long the game lasted; that is checked and then dropped, not stored.</li><li><strong>When you last sent a score</strong>, to limit how often scores can be sent.</li><li><strong>Name reports</strong>: if you report another player's name, we keep the report with your account so we can act on it, and to limit how many reports one player can send.</li><li><strong>Your login session</strong>: a token saved on your device so you stay logged in.</li></ul>
+<h3 id="if-you-buy-gems">If you buy gems</h3>
+<p>Payment is handled entirely by Google Play or Apple's App Store. <strong>We never see your card number, bank details or billing address.</strong></p>
+<p>Through our payments provider, RevenueCat, we receive which pack you bought, when, its price and currency, the store's order number, and your gem balance.</p>
+<h3 id="technical-data">Technical data</h3>
+<p>Like any online service, our servers keep request logs for a short time. They include your IP address and basic details of the request, and are used to keep the service secure and to fix faults.</p>
+<h3 id="support-emails">Support emails</h3>
+<p>If you email us, we receive your email address and whatever you write.</p>
+<h3 id="what-the-game-does-not-collect">What the game does not collect</h3>
+<p>The game does not ask for or collect your location, contacts, photos, camera, microphone or advertising ID. The only permission it asks for is internet access.</p>
+<hr>
+<h2 id="3-why-we-use-it-and-our-legal-basis">3. Why we use it, and our legal basis</h2>
+<p>If you are in the UK or the EU, the GDPR requires us to name a legal basis for each use. Here it is.</p>
+<div class="table-wrap"><table><thead><tr><th>What we do</th><th>Why</th><th>Legal basis (GDPR Art. 6)</th></tr></thead><tbody><tr><td>Create and run your account, save your progress online</td><td>You asked us to</td><td>Contract, Art. 6(1)(b)</td></tr><tr><td>Send login codes by email</td><td>So you can log in without a password</td><td>Contract, Art. 6(1)(b)</td></tr><tr><td>Show your name and scores on the leaderboard</td><td>It is part of the game</td><td>Contract, Art. 6(1)(b)</td></tr><tr><td>Sell gems and keep your gem balance</td><td>To provide what you paid for</td><td>Contract, Art. 6(1)(b)</td></tr><tr><td>Keep purchase records</td><td>Tax and accounting duties</td><td>Legal obligation, Art. 6(1)(c)</td></tr><tr><td>Reject impossible scores, limit requests, keep logs</td><td>To stop cheating and abuse and keep the service working</td><td>Legitimate interests, Art. 6(1)(f)</td></tr><tr><td>Answer your emails</td><td>You asked for help</td><td>Legitimate interests, Art. 6(1)(f)</td></tr></tbody></table></div>
+<p>Where we rely on legitimate interests, we have considered whether our interest is outweighed by your privacy. You can object; see <a href="#12-your-rights">section 12</a>.</p>
+<hr>
+<h2 id="4-what-other-players-can-see">4. What other players can see</h2>
+<p><strong>The leaderboard is public.</strong> Anyone using Last Glyph, logged in or not, can see your player name, your scores, the wave you reached, your typing speed and the ship you fly. We may also show the leaderboard on our website.</p>
+<p><strong>Your email address is never shown to anyone.</strong></p>
+<p>Players can report a name. A name that several players report is hidden from the leaderboard until we review it. Any player can also hide a name from their own view of the leaderboard.</p>
+<p>If you would rather stay private, choose a player name that does not reveal who you are.</p>
+<hr>
+<h2 id="5-companies-that-process-data-for-us">5. Companies that process data for us</h2>
+<p>These companies process data on our behalf. They are bound to use it only to provide their service to us.</p>
+<div class="table-wrap"><table><thead><tr><th>Company</th><th>What it does</th><th>What it receives</th></tr></thead><tbody><tr><td><strong>Supabase</strong></td><td>Accounts, login and the database</td><td>Your email, player name, progress, scores and request logs</td></tr><tr><td><strong>Resend</strong></td><td>Sends the login code emails</td><td>Your email address and the content of the email</td></tr><tr><td><strong>RevenueCat</strong></td><td>Manages gem purchases and gem balances</td><td>Your account's random ID, your purchases and your gem balance. Not your email or your name</td></tr><tr><td><strong>Google Play</strong></td><td>Payments on Android, and delivers the app</td><td>Your purchase. Google, not us, holds your payment details</td></tr><tr><td><strong>Apple</strong></td><td>Payments on iPhone, and delivers the app</td><td>The same, on Apple's side</td></tr><tr><td><strong>GitHub</strong></td><td>Hosts this website</td><td>Visitors' IP addresses, in its server logs</td></tr></tbody></table></div>
+<p>We do not give your personal data to anyone else, except where the law requires it.</p>
+<hr>
+<h2 id="6-where-your-data-is-stored">6. Where your data is stored</h2>
+<p>Our database is hosted by Supabase in <strong>Japan</strong>. RevenueCat and Resend operate from the <strong>United States</strong>. We may also access the data ourselves from outside the UK and EEA, under the same safeguards.</p>
+<p>Where personal data of UK or EU users is transferred outside the UK or EEA, we rely on:</p>
+<ul><li><strong>Adequacy decisions</strong>, where one exists. The EU and the UK both recognise Japan as providing adequate protection.</li><li><strong>Standard Contractual Clauses</strong> (and the UK Addendum) in our agreements with companies in countries without an adequacy decision, such as the United States.</li></ul>
+<hr>
+<h2 id="7-what-we-do-not-do">7. What we do not do</h2>
+<ul><li><strong>We do not sell your personal information.</strong> Under the CCPA/CPRA, we do not "sell" or "share" personal information as those terms are defined.</li><li><strong>The game shows no ads</strong> and does not use an advertising ID.</li><li><strong>There is no third-party analytics or tracking code in the game.</strong> No Google Analytics, no Firebase Analytics, no advertising networks.</li><li><strong>We do not track you across other apps or websites.</strong></li><li><strong>We do not make automated decisions about you</strong> that have legal or similarly significant effects. The only automatic check is that a score is possible for the time played.</li></ul>
+<hr>
+<h2 id="8-children">8. Children</h2>
+<p><strong>Last Glyph is for people aged 13 and over.</strong> It is not directed at children under 13, and we do not knowingly collect data from anyone under 13.</p>
+<p>If you believe a child under 13 has an account, email <strong><a href="mailto:support@lastglyph.com">support@lastglyph.com</a></strong> and we will delete it.</p>
+<p>If you are under 18, ask a parent or guardian before buying gems.</p>
+<hr>
+<h2 id="9-security">9. Security</h2>
+<ul><li><strong>In transit:</strong> all traffic between the game and our servers uses HTTPS (TLS).</li><li><strong>At rest:</strong> our database is encrypted at rest by our hosting provider.</li><li><strong>Access control:</strong> the game cannot read or write the database directly. It can only call a small set of server functions, and each one checks who you are first. Row-level security is on for every table.</li><li><strong>No passwords:</strong> you log in with a one-time code sent to your email, so there is no password of yours for anyone to steal from us.</li><li>Your login session is stored in the game's private storage on your device.</li></ul>
+<p>No system is perfectly secure. If we discover a breach affecting your personal data, we will notify the relevant supervisory authority within 72 hours where the law requires it, and we will tell you if there is a high risk to you.</p>
+<hr>
+<h2 id="10-how-long-we-keep-things">10. How long we keep things</h2>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>How long</th></tr></thead><tbody><tr><td>Your account, progress and leaderboard scores</td><td>Until you delete your account</td></tr><tr><td>Weekly leaderboards</td><td>Each week's board is kept after the week ends, until you delete your account</td></tr><tr><td>Name reports</td><td>Until the reporting or the reported account is deleted</td></tr><tr><td>Request logs</td><td>A short time, at most 90 days</td></tr><tr><td>Purchase records</td><td>As long as tax and accounting law requires</td></tr><tr><td>Backups</td><td>Deleted data leaves our backups as they age out, normally within 30 days</td></tr><tr><td>Support emails</td><td>As long as we need them to help you</td></tr></tbody></table></div>
+<hr>
+<h2 id="11-deleting-your-account">11. Deleting your account</h2>
+<p>You can delete your account inside the game: on the main menu, tap <strong>ACCOUNT</strong>, then <strong>DELETE ACCOUNT</strong>, then <strong>DELETE FOREVER</strong>. It happens immediately and cannot be undone.</p>
+<p>This erases your email address, your player name, your online progress and all your leaderboard scores. <strong>Unspent gems and the ships on your account are lost, and are not refunded.</strong></p>
+<p>Purchase records stay with Google Play or Apple, and with RevenueCat, linked only to a random ID that no longer leads to you. Guest pilots saved on your device stay there until you uninstall the game.</p>
+<p>The full details, and how to ask us to delete your account if you can no longer open the game, are on the <a href="../delete-account/">Delete your account</a> page.</p>
+<hr>
+<h2 id="12-your-rights">12. Your rights</h2>
+<p>Wherever you live, you can email <strong><a href="mailto:support@lastglyph.com">support@lastglyph.com</a></strong> to exercise any of these. We will not charge you and we will not make it difficult.</p>
+<ul><li><strong>Access</strong>: get a copy of your data. We will send it to you as a JSON file.</li><li><strong>Correction</strong>: fix anything wrong, including your player name.</li><li><strong>Deletion</strong>: see <a href="#11-deleting-your-account">section 11</a>.</li><li><strong>Portability</strong>: the copy above is machine-readable.</li><li><strong>Restriction and objection</strong>: ask us to stop a particular use.</li><li><strong>Complain</strong>: you can complain to your data protection authority. In the UK that is the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</li></ul>
+<h3 id="if-you-are-in-california">If you are in California</h3>
+<p>Under the CCPA/CPRA you have the right to know what we collect, to delete it, to correct it, and not to be discriminated against for using those rights. <strong>We do not sell or share your personal information</strong>, so there is nothing to opt out of.</p>
+<h3 id="response-times">Response times</h3>
+<p>We aim to respond within 30 days, and within one month as the GDPR requires. If a request is complex we may take longer, and we will tell you why.</p>
+<hr>
+<h2 id="13-changes-to-this-policy">13. Changes to this policy</h2>
+<p>We will update this page when the game changes.</p>
+<ul><li>The <strong>Last updated</strong> date at the top always shows the current version.</li><li>For <strong>significant</strong> changes, such as a new kind of data or a new company receiving it, we will tell you in the game <strong>before</strong> the change takes effect.</li><li>Minor corrections and clarifications will just appear here.</li></ul>
+<hr>
+<h2 id="14-contact">14. Contact</h2>
+<p>Questions, requests or complaints about privacy:</p>
+<p><strong><a href="mailto:support@lastglyph.com">support@lastglyph.com</a></strong></p>
+<p>Last Glyph is made by Prime Software Studio.</p>
+</main>
+<footer class="site">
+  <p><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a><a href="../delete-account/">Delete your account</a><a href="../support/">Support</a></p>
+  <p>Last Glyph is made by Prime Software Studio · <a href="mailto:support@lastglyph.com">support@lastglyph.com</a></p>
+</footer>
+</body>
+</html>
